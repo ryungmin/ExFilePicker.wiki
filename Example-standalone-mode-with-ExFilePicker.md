@@ -21,7 +21,9 @@ public class FilePickerActivity extends ExFilePickerActivity {
             String path = getCurrentDirectory().getAbsolutePath();
             if (!path.endsWith("/")) path += "/";
 
-            object = new ExFilePickerParcelObject(path, getSelected(), getSelected().size());
+            object = new ExFilePickerParcelObject(path, 
+                                                  getSelected(), 
+                                                  getSelected().size());
         }
 
         if (object.count > 0) {
